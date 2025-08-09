@@ -1,4 +1,5 @@
-import {
+revisting-react-class/Mhok
+
   BeakerIcon,
   HomeIcon,
   ShoppingCartIcon,
@@ -44,3 +45,4 @@ function Navbar() {
 }
 
 export default Navbar;
+ main
